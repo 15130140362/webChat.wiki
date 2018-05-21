@@ -8,5 +8,5 @@
 * 换行的支持
 ![支持回车](https://github.com/15130140362/webChat/blob/master/images/chat.png)
 * 支持识别URL，自动显示隐藏消息
-![scroll](https://github.com/15130140362/webChat/tree/master/images/scroll.png)
+![scroll](https://github.com/15130140362/webChat/blob/master/images/scroll.png)
 ![跳转](https://github.com/15130140362/webChat/blob/master/images/href.png)
