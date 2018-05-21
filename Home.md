@@ -7,6 +7,6 @@
 ### 运行局部截图
 * 换行的支持
 ![支持回车](https://github.com/15130140362/webChat/blob/master/images/chat.png)
-* 支持识别URL，自动显示隐藏消息
+* 支持识别URL，自动显示隐藏消息，并且点击后自动跳转
 ![scroll](https://github.com/15130140362/webChat/blob/master/images/scroll.png)
 ![跳转](https://github.com/15130140362/webChat/blob/master/images/href.png)
